@@ -1,0 +1,1 @@
+[Database Schema Design](https://github.com/mikemillercodes/API-project/blob/main/airbnb_dbdiagram.png)
